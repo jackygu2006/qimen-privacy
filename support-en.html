@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Qianwen Support</title>
+<meta name="description" content="Qianwen (offline Qimen Dunjia) support: quick start, FAQ, troubleshooting and contact details.">
+<style>
+  :root {
+    --ink: #20242c;
+    --ink-soft: #4a5058;
+    --cream: #f6f2ea;
+    --paper: #fffdf8;
+    --line: #e4dccd;
+    --brand: #7a4e3b;
+    --brand-soft: #f0e2d8;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--cream);
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang TC",
+      "Hiragino Sans", "Noto Sans CJK TC", "Microsoft JhengHei", sans-serif;
+    line-height: 1.85;
+    font-size: 16px;
+  }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 40px 22px 72px; }
+  header { padding-bottom: 22px; border-bottom: 1px solid var(--line); margin-bottom: 28px; }
+  .brand { display: flex; align-items: center; gap: 12px; }
+  .mark {
+    width: 44px; height: 44px; border-radius: 50%;
+    background: radial-gradient(circle at 30% 30%, #f6f2ea 0 46%, #c6512f 46% 100%);
+    box-shadow: inset 0 0 0 1px rgba(0,0,0,.08);
+    flex: 0 0 auto;
+  }
+  h1 { font-size: 26px; line-height: 1.35; margin: 0; letter-spacing: .02em; }
+  .sub { color: var(--ink-soft); font-size: 13px; margin-top: 6px; }
+  .meta {
+    margin-top: 18px; padding: 14px 16px; background: var(--paper);
+    border: 1px solid var(--line); border-radius: 12px;
+    font-size: 13px; color: var(--ink-soft);
+  }
+  .meta b { color: var(--ink); font-weight: 600; }
+  h2 {
+    font-size: 18px; margin: 34px 0 10px; padding-left: 11px;
+    border-left: 3px solid var(--brand); line-height: 1.4;
+  }
+  p { margin: 10px 0; }
+  ul { margin: 10px 0; padding-left: 22px; }
+  li { margin: 6px 0; }
+  .card {
+    background: var(--paper); border: 1px solid var(--line);
+    border-radius: 14px; padding: 18px 20px; margin: 16px 0;
+  }
+  .highlight {
+    background: var(--brand-soft); border: 1px solid #e2c9b8;
+    border-radius: 14px; padding: 18px 20px; margin: 18px 0;
+  }
+  .highlight strong { color: var(--brand); }
+  table { width: 100%; border-collapse: collapse; margin: 14px 0; font-size: 14px; }
+  th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { background: #f3ece1; font-weight: 600; }
+  tr:last-child td { border-bottom: none; }
+  a { color: var(--brand); text-decoration: none; border-bottom: 1px solid rgba(122,78,59,.3); }
+  a:hover { border-bottom-color: var(--brand); }
+  footer {
+    margin-top: 48px; padding-top: 20px; border-top: 1px solid var(--line);
+    font-size: 12px; color: var(--ink-soft); text-align: center;
+  }
+  @media (max-width: 480px) {
+    .wrap { padding: 28px 16px 56px; }
+    h1 { font-size: 22px; }
+    h2 { font-size: 16px; margin-top: 28px; }
+    body { font-size: 15px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <div class="brand">
+    <div class="mark" aria-hidden="true"></div>
+    <div>
+      <h1>Qianwen Support</h1>
+      <div class="sub">Offline Qimen Dunjia · iOS App</div>
+    </div>
+  </div>
+  <div class="meta">
+    <b>Covers:</b> the iOS app “Qianwen” (Bundle ID: com.qimen.lite)<br>
+    <b>Current version:</b> 1.0.1　·　<b>Last updated:</b> 7 December 2026
+  </div>
+</header>
+
+<div class="highlight">
+  <strong>Start here:</strong> Qianwen is a fully offline Qimen Dunjia charting tool. All charting, explanations, focus parameters and energy calculations run on your iPhone. No network and no account are required. The answers below usually resolve common questions.
+</div>
+
+<h2>1. Quick start</h2>
+<ol class="steps">
+  <li><b>Time</b>: choose the chart date and time, select Hour or Ke Qimen, then Chaibu or Zhirun.</li>
+  <li><b>Chart</b>: review the four pillars, solar term, ju number and the nine-palace chart. Tap any palace, star, door, deity or stem for its explanation.</li>
+  <li><b>Focus and energy</b>: choose a scenario or define your own focus parameters, generate six-axis radar charts and a five-element relation graph, then save the analysis.</li>
+</ol>
+
+<h2>2. Frequently asked questions</h2>
+
+<details open>
+  <summary>What does the small text and the corner badges on the nine-palace chart mean?</summary>
+  <p>Each palace shows the palace name and number (top-left), then the earth stem, the eight deities, nine stars and eight doors, and the heaven stem (right side, top and bottom). Badges: <b>F</b> = Chief Deity, <b>D</b> = Chief Door, <b>H</b> = Horse star, <b>V</b> = Day void, <b>Tomb</b> = entombed.</p>
+</details>
+
+<details>
+  <summary>What is the difference between Hour Qimen and Ke Qimen?</summary>
+  <p>Hour Qimen casts one chart per two-hour double-hour and suits most questions. Ke Qimen casts one chart per 10 minutes and is finer-grained, for cases that need minute precision. The two are calculated differently; choose according to your need.</p>
+</details>
+
+<details>
+  <summary>Should I choose Chaibu or Zhirun?</summary>
+  <p>Chaibu derives the ju directly from the solar term and day stem-branch and is straightforward. Zhirun adjusts for cases where the ju runs ahead of or behind the solar term, so the ju number may differ. If you have no specific requirement, start with Chaibu.</p>
+</details>
+
+<details>
+  <summary>What does “cannot be located” mean on the focus page?</summary>
+  <p>It usually means the chosen focus does not exist in the current chart (for example there is no Rui star), or the parameter and type do not match. Check that Type and Value correspond — for example “Life” pairs with Door and “Chief” pairs with Deity. When Rui and Qin share a palace, the app resolves them automatically.</p>
+</details>
+
+<details>
+  <summary>What do the six radar axes represent?</summary>
+  <p>The axes are Deity, Stem, Total Energy, Focus, Star and Door. A higher value means stronger relative energy for that focus in its palace. Penalties such as punishment, tomb, clash and void are listed below the chart.</p>
+</details>
+
+<details>
+  <summary>How do I read the relation graph colours?</summary>
+  <p>Green = generating, red = overcoming, blue = same element. Arrows show the direction of the relationship.</p>
+</details>
+
+<details>
+  <summary>Is history synced to the cloud or kept across devices?</summary>
+  <p>No. History is stored only on this device and, in the current version, only for the running session. The App uploads no data and offers no cross-device sync.</p>
+</details>
+
+<details>
+  <summary>Does the app need a network connection?</summary>
+  <p>No. Every feature works in Airplane Mode. The App contains no networking code.</p>
+</details>
+
+<details>
+  <summary>Why is the supported range 1900–2100?</summary>
+  <p>The App bundles solar-term and sexagenary-cycle data for 1900–2100 so results stay stable and reproducible. Dates outside this range are rejected with a notice.</p>
+</details>
+
+<details>
+  <summary>My result differs from another app — which is correct?</summary>
+  <p>Qimen Dunjia has several schools and casting rules (Chaibu, Zhirun, Yin Pan, Fei Pan and others), so the ju number and chart may legitimately differ. This App uses the traditional rotating-plate method with Hour/Ke and Chaibu/Zhirun under fixed rules, so its results are reproducible. Differences usually come from school or casting method.</p>
+</details>
+
+<details>
+  <summary>Does the app collect my data?</summary>
+  <p>No. The App does not collect, upload or share any personal data and integrates no third-party SDKs. See the <a href="./">Privacy Policy</a>.</p>
+</details>
+
+<h2>3. Troubleshooting</h2>
+<h3>The app will not launch or keeps crashing</h3>
+<ul>
+  <li>Confirm iOS 15.0 or later.</li>
+  <li>Close the App and reopen it.</li>
+  <li>If the problem persists, uninstall and reinstall.</li>
+  <li>If it still fails, email us with device model, iOS version and the steps you took.</li>
+</ul>
+
+<h3>The display looks wrong</h3>
+<ul>
+  <li>Try switching between light and dark mode to check for a theme issue.</li>
+  <li>With larger system text, some labels may wrap; adjusting the system font size can help.</li>
+  <li>Please include a screenshot so we can locate the problem.</li>
+</ul>
+
+<h3>The chart result is not what I expected</h3>
+<ul>
+  <li>Check the chart time (time zone, date, double-hour).</li>
+  <li>Check the charting method (Chaibu / Zhirun) and period (Hour / Ke).</li>
+  <li>After 23:00 the day pillar advances to the next day; note this boundary.</li>
+</ul>
+
+<h2>4. What to include when reporting a problem</h2>
+<div class="card">
+  <ul>
+    <li>Device model (for example iPhone 17 Pro)</li>
+    <li>iOS version (for example iOS 18.7.12)</li>
+    <li>App version (shown on the Settings page)</li>
+    <li>The steps taken before the problem occurred</li>
+    <li>A screenshot, if available</li>
+  </ul>
+</div>
+
+<h2>5. Feature requests</h2>
+<p>We welcome suggestions and feedback. When writing, please describe:</p>
+<ul>
+  <li>The feature you would like added or improved</li>
+  <li>Your use case and the expected benefit</li>
+  <li>Whether you would be willing to help test it</li>
+</ul>
+
+<h2>6. Contact us</h2>
+<div class="card">
+  <p><b>Developer:</b> Jacky Gu</p>
+  <p><b>Email:</b> <a href="mailto:guqianfeng@gmail.com">guqianfeng@gmail.com</a></p>
+  <p><b>Response time:</b> usually 1–3 business days</p>
+  <p><b>App:</b> Qianwen (com.qimen.lite)</p>
+</div>
+
+<h2>7. Related links</h2>
+<ul>
+  <li><a href="./">Privacy Policy (English)</a></li>
+  <li><a href="privacy-zh-Hant.html">Privacy Policy (Traditional Chinese)</a></li>
+  <li><a href="zh-Hans.html">Privacy Policy (Simplified Chinese)</a></li>
+  <li><a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of Use (Apple standard EULA)</a></li>
+</ul>
+
+<h2>8. Disclaimer</h2>
+<p>Qianwen is provided for the study of traditional culture and for entertainment reference only. It does not constitute medical, legal, financial or psychological advice and does not guarantee any prediction. Users assume their own decision-making risk.</p>
+
+<footer>
+  Qianwen · Offline Qimen Dunjia<br>
+  © 2026 Jacky Gu. All rights reserved.
+</footer>
+
+
+</div>
+</body>
+</html>

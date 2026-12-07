@@ -1,37 +1,35 @@
 # 乾問 · 隱私政策與技術支援 / Privacy & Support
 
-iOS App「乾問」（Bundle ID: `com.qimen.lite`）的隐私政策与技术支持页面，提供**英文、繁体中文、简体中文**三套独立版本。
+iOS App「乾問」（Bundle ID: `com.qimen.lite`）的隐私政策与技术支持页面，提供**繁体中文（默认）、简体中文、英文**三套独立版本。
 
 ## 页面
 
-| 页面 | 英文（默认） | 繁体中文 | 简体中文 |
+| 页面 | 繁体中文（默认） | 简体中文 | 英文 |
 |---|---|---|---|
-| 隐私政策 | `index.html` | `privacy-zh-Hant.html` | `zh-Hans.html` |
-| 技术支持 | `support-en.html` | `support.html` | `support-zh-Hans.html` |
+| 隐私政策 | `index.html` | `zh-Hans.html` | `privacy-en.html` |
+| 技术支持 | `support.html` | `support-zh-Hans.html` | `support-en.html` |
 
 > 所有页面均为独立静态页面，无可执行的 JavaScript、无统计脚本、无外部字体依赖。
 
 ## 线上地址
 
 ```text
-隐私政策（英）  https://jackygu2006.github.io/qimen-privacy/
-隐私政策（繁）  https://jackygu2006.github.io/qimen-privacy/privacy-zh-Hant.html
+隐私政策（繁）  https://jackygu2006.github.io/qimen-privacy/
 隐私政策（简）  https://jackygu2006.github.io/qimen-privacy/zh-Hans.html
-技术支持（英）  https://jackygu2006.github.io/qimen-privacy/support-en.html
+隐私政策（英）  https://jackygu2006.github.io/qimen-privacy/privacy-en.html
 技术支持（繁）  https://jackygu2006.github.io/qimen-privacy/support.html
 技术支持（简）  https://jackygu2006.github.io/qimen-privacy/support-zh-Hans.html
+技术支持（英）  https://jackygu2006.github.io/qimen-privacy/support-en.html
 ```
 
 ## App Store Connect 填写
 
-主语言为英文，因此英文条目使用根路径的隐私政策。
+App Store Connect 主语言为**繁体中文**，因此繁体条目使用根路径的隐私政策。
 
-| 字段 | 英文 | 繁体中文 | 简体中文 |
+| 字段 | 繁体中文（主语言） | 简体中文 | 英文 |
 |---|---|---|---|
-| 隐私政策网址 | `https://jackygu2006.github.io/qimen-privacy/` | `https://jackygu2006.github.io/qimen-privacy/privacy-zh-Hant.html` | `https://jackygu2006.github.io/qimen-privacy/zh-Hans.html` |
-| 技术支持网址 | `https://jackygu2006.github.io/qimen-privacy/support-en.html` | `https://jackygu2006.github.io/qimen-privacy/support.html` | `https://jackygu2006.github.io/qimen-privacy/support-zh-Hans.html` |
-
-> 若主语言仍设为繁体中文，请把繁体隐私政策改为根路径，英文改用 `privacy-en.html`。
+| 隐私政策网址 | `https://jackygu2006.github.io/qimen-privacy/` | `https://jackygu2006.github.io/qimen-privacy/zh-Hans.html` | `https://jackygu2006.github.io/qimen-privacy/privacy-en.html` |
+| 技术支持网址 | `https://jackygu2006.github.io/qimen-privacy/support.html` | `https://jackygu2006.github.io/qimen-privacy/support-zh-Hans.html` | `https://jackygu2006.github.io/qimen-privacy/support-en.html` |
 
 ## 内容摘要
 

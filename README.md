@@ -50,6 +50,11 @@ App Store Connect 主语言为**繁体中文**，因此繁体条目使用根路�
 - 问题回报清单
 - 联系方式
 
+## 兼容旧链接
+
+`privacy-zh-Hant.html` 保留为跳转页（`meta refresh` 到根路径），
+避免已填进 App Store Connect 的旧链接出现 404。
+
 ## 维护
 
 如 App 未来新增账号、云端同步、订阅或崩溃上报，需要同步更新三套隐私政策，并重新评估 App Store 隐私标签。
